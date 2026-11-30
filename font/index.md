@@ -63,6 +63,7 @@ I choose specifically Futhorc runes to work upon as I feel this is more correct 
 ## Development
 
 The premise is that for each common letter in the Latin Script I needed and Equivalent in Runic Script. Runes are characteristically composed of straight lines. This is hypothesised due to medium dependency according to 'The world's writing systems by Daniels, Peter T; Bright, William, 1928-2006, Section 25: The Runic Script; page 335', being the exact quote:
+
 > The epigraphic character of runic lettering, with its avoidance of curves, may have resulted from initial scratching of runes into wood ...
 
 I have noticed that many runic scripts also avoid horizontal lines, my hypothesis is that carvings where done left to right, due to right hand being dominant and thus holding the scratching implement. Thus writing would have been along the horizontal axis. That means that when a part of a tree is split to provide a blank to write on, the grain of the wood would also be horizontal. If you would carve horizontal lines you increase the likelihood of unintentionally splitting the wood again.
