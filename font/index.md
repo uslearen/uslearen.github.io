@@ -135,6 +135,7 @@ The þ, ᛝ have well known mapping to ‘**th**’ (þ) and ‘**ng**’ (ŋ).
 For the other ones I decided to follow the same practice of reversing the digraph and choose to map the most common English vowel combinations to those runes, but this also meant I needed a glyph to represent them. I choose the German umlaut to identify them.
 
 This looks like this:
+
 | Digraph | Monograph | Runic |
 | ------- | --------- | ----- |
 | th      | þ         | ᚦ     |
