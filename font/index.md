@@ -40,7 +40,7 @@ If your browser [supports](https://www.w3schools.com/cssref/atrule_font-face.php
 
 The mapping of those runes and the runes themselves are intended for practical use and as such workability has been prioritised over historical accuracy. You can read more about this in the Development section. This font is free to use, both privately and commercially based on the [SIL Open Font License](https://openfontlicense.org/), a requirement as it itself is based on the [Noto Project](https://github.com/notofonts).
 
-The kerning tables (spacing between each letter) have been programmatically defined, they should be serviceable for standard text. Though if you do any graphic design with these, you probably want to nudge them to your preference, like you would do for any font type.
+The kerning tables (spacing between each letter) have been programmatically defined and work for standard text use. Though if you do any graphic design with these, as with all fonts, you want to nudge them to your preference.
 
 ## Download
 
@@ -62,7 +62,8 @@ I choose specifically Futhorc runes to work upon as I feel this is more correct 
 
 ## Development
 
-The premise is that for each common letter in the Latin Script I needed and Equivalent in Runic Script. Runes are characteristically composed of straight lines. This is hypothesised due to medium dependency according to 'The world's writing systems by Daniels, Peter T; Bright, William, 1928-2006, Section 25: The Runic Script; page 335', being the exact quote "The epigraphic character of runic lettering, with its avoidance of curves, may have resulted from initial scratching of runes into wood..." .
+The premise is that for each common letter in the Latin Script I needed and Equivalent in Runic Script. Runes are characteristically composed of straight lines. This is hypothesised due to medium dependency according to 'The world's writing systems by Daniels, Peter T; Bright, William, 1928-2006, Section 25: The Runic Script; page 335', being the exact quote:
+> The epigraphic character of runic lettering, with its avoidance of curves, may have resulted from initial scratching of runes into wood ...
 
 I have noticed that many runic scripts also avoid horizontal lines, my hypothesis is that carvings where done left to right, due to right hand being dominant and thus holding the scratching implement. Thus writing would have been along the horizontal axis. That means that when a part of a tree is split to provide a blank to write on, the grain of the wood would also be horizontal. If you would carve horizontal lines you increase the likelihood of unintentionally splitting the wood again.
 
@@ -128,9 +129,21 @@ With my changes and my design it looks like this:
 
 ![](../images/table_az.png)
 
-I also wanted to preserve the thorn þ and eng ŋ runes, which are use to substitute ‘**th**’ and ‘**ng**’ with ᚦ and ᛝ. The othala ᛟ is in English related to the letter O, when pronounced like in ‘w**o**rd’.
+Now all standard latin letters have been mapped to a runic counterpart, but there are still runes left with no mapping to latin: þ, ᛝ, ᛟ, ᚣ, ᚫ, ᛠ, ᛇ.
+The þ, ᛝ have well known mapping to ‘**th**’ (þ) and ‘**ng**’ (ŋ).
 
-As mentioned before the ᚣ rune is likely to be diphthong like long vowel for U. Similarly for vowel combinations like ea, like in B**ea**r, the ᚫ is used whilst the ea in y**ea**r is more like long ee, which is the rune ᛠ. Another one is the long i for example in n**i**ce, that rune would be ᛇ.
+For the other ones I decided to follow the same practice of reversing the digraph and choose to map the most common English vowel combinations to those runes, but this also meant I needed a glyph to represent them. I choose the German umlaut to identify them.
+
+This looks like this:
+| Digraph | Monograph | Runic |
+| ------- | --------- | ----- |
+| th      | þ         | ᚦ     |
+| ng      | ŋ         | ᛝ     |
+| ai      | ä         | ᚫ     |
+| ea      | ë         | ᛠ     |
+| ie      | ï         | ᛇ     |
+| ou      | ö         | ᛟ     |
+| ue      | ü         | ᚣ     |
 
 So putting that together it will look like this:
 
@@ -154,56 +167,26 @@ For the punctuation marks, I just tried to give it some relative meaning and com
 
 ### Usage
 
-Personally, for my use, I am going to use the non a-z runes but only if back transliteration will result in the ‘correct’ English spelling.
-
-Here is how I determine if I am going to replace vowels/combinations:
-
-#### ea
-
-- As in B**ea**r > ä > ᚫ
-- As in D**ea**r > ë > ᛠ
-- As in R**ea**ct or Br**ea**d > ea > ᛖᚪ
-
-#### i
-
-- As in K**i**te > ï > ᛇ
-- As in K**i**t > i > ᛁ
-
-#### o
-
-- As in h**o**t > o > ᚩ
-- As in w**o**rd > ö > ᛟ
-
-#### ue
-
-- As in c**ue** > ü > ᚣ
-- As in d**ue**t > ue > ᚢᛖ
-
-#### th
-
-- As in **th**in (þ) > þ > ᚦ
-- As in **th**is (ð) > þ > ᚦ
-- As in ho**th**ead > th > ᛏᚻ
-
-#### ng
-
-- As in E**ng**lish > ŋ > ᛝ
-- As in o**ng**oing > ng > ᚾᚷ
+Personally, for my use, I previously tried to map the digraph/monograph runes
+only when the English pronunciation required it, but I have since revised my
+opinion and just use it as a general replacement for those letter combinations,
+as how a word is written in English is only a hint and not a directive of its
+pronunciation.
 
 ### Writing of the special characters
 
 On linux and unix systems you can use the compose key (by default alt-gr) and key combinations. On Windows you can either use alt keys or install a program that adds linux like compose functionality, for example this. Here is a table of compose key descriptions.
 
 
-| Upper | Lower | As in    | Unicode Upper | Unicode Lower | Compose +            |
-| ------- | ------- | ---------- | --------------- | --------------- | ---------------------- |
-| Ä    | ä    | B**ea**r | 00c4          | 00e4          | “ then A or a       |
-| Ë    | ë    | H**ea**r | 112           | 113           | “ then E or e       |
-| Ï    | ï    | H**i**de | 00cf          | 00ef          | “ then I or i       |
-| Ö    | ö    | W**o**rd | 00d6          | 00f6          | “ then O or o       |
-| Ü    | ü    | C**ue**s | 00dc          | 00fc          | “ then U or u       |
-| Ŋ    | ŋ    | Pi**ng** | 014a          | 014b          | N then G or n then g |
-| Þ    | þ    | **Th**e  | 00de          | 00fe          | T then H or t then h |
+| Upper | Lower | Unicode Upper | Unicode Lower | Compose +            |
+| ------- | ------- | --------------- | --------------- | ---------------------- |
+| Ä    | ä    | 00c4          | 00e4          | “ then A or a       |
+| Ë    | ë    | 112           | 113           | “ then E or e       |
+| Ï    | ï    | 00cf          | 00ef          | “ then I or i       |
+| Ö    | ö    | 00d6          | 00f6          | “ then O or o       |
+| Ü    | ü    | 00dc          | 00fc          | “ then U or u       |
+| Ŋ    | ŋ    | 014a          | 014b          | N then G or n then g |
+| Þ    | þ    | 00de          | 00fe          | T then H or t then h |
 
 ### Spaces
 

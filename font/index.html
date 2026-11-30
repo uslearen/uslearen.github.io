@@ -307,11 +307,10 @@
                 based on the <a href="https://github.com/notofonts">Noto
                 Project</a>.</p>
                 <p>The kerning tables (spacing between each letter) have
-                been programmatically defined, they should be
-                serviceable for standard text. Though if you do any
-                graphic design with these, you probably want to nudge
-                them to your preference, like you would do for any font
-                type.</p>
+                been programmatically defined and work for standard text
+                use. Though if you do any graphic design with these, as
+                with all fonts, you want to nudge them to your
+                preference.</p>
                 <h2 id="download">Download</h2>
                 <p><a href="AnglishNotoSansRegular.ttf">Please click on
                 this link to download, after download double click the
@@ -358,10 +357,10 @@
                 This is hypothesised due to medium dependency according
                 to ‘The world’s writing systems by Daniels, Peter T;
                 Bright, William, 1928-2006, Section 25: The Runic
-                Script; page 335’, being the exact quote “The epigraphic
-                character of runic lettering, with its avoidance of
-                curves, may have resulted from initial scratching of
-                runes into wood…” .</p>
+                Script; page 335’, being the exact quote: &gt; The
+                epigraphic character of runic lettering, with its
+                avoidance of curves, may have resulted from initial
+                scratching of runes into wood …</p>
                 <p>I have noticed that many runic scripts also avoid
                 horizontal lines, my hypothesis is that carvings where
                 done left to right, due to right hand being dominant and
@@ -642,18 +641,20 @@
                 </table>
                 <p>With my changes and my design it looks like this:</p>
                 <p><img src="../images/table_az.png" /></p>
-                <p>I also wanted to preserve the thorn þ and eng ŋ
-                runes, which are use to substitute ‘<strong>th</strong>’
-                and ‘<strong>ng</strong>’ with ᚦ and ᛝ. The othala ᛟ is
-                in English related to the letter O, when pronounced like
-                in ‘w<strong>o</strong>rd’.</p>
-                <p>As mentioned before the ᚣ rune is likely to be
-                diphthong like long vowel for U. Similarly for vowel
-                combinations like ea, like in B<strong>ea</strong>r, the
-                ᚫ is used whilst the ea in y<strong>ea</strong>r is more
-                like long ee, which is the rune ᛠ. Another one is the
-                long i for example in n<strong>i</strong>ce, that rune
-                would be ᛇ.</p>
+                <p>Now all standard latin letters have been mapped to a
+                runic counterpart, but there are still runes left with
+                no mapping to latin: þ, ᛝ, ᛟ, ᚣ, ᚫ, ᛠ, ᛇ. The þ, ᛝ have
+                well known mapping to ‘<strong>th</strong>’ (þ) and
+                ‘<strong>ng</strong>’ (ŋ).</p>
+                <p>For the other ones I decided to follow the same
+                practice of reversing the digraph and choose to map the
+                most common English vowel combinations to those runes,
+                but this also meant I needed a glyph to represent them.
+                I choose the German umlaut to identify them.</p>
+                <p>This looks like this: | Digraph | Monograph | Runic |
+                | ——- | ——— | —– | | th | þ | ᚦ | | ng | ŋ | ᛝ | | ai |
+                ä | ᚫ | | ea | ë | ᛠ | | ie | ï | ᛇ | | ou | ö | ᛟ | |
+                ue | ü | ᚣ |</p>
                 <p>So putting that together it will look like this:</p>
                 <p><img src="../images/table_extra.png" /></p>
                 <p>Note that the ᛇ has been in my font flipped
@@ -678,44 +679,13 @@
                 invention too.</p>
                 <p><img src="../images/table_punctuations.png" /></p>
                 <h3 id="usage">Usage</h3>
-                <p>Personally, for my use, I am going to use the non a-z
-                runes but only if back transliteration will result in
-                the ‘correct’ English spelling.</p>
-                <p>Here is how I determine if I am going to replace
-                vowels/combinations:</p>
-                <h4 id="ea">ea</h4>
-                <ul>
-                <li>As in B<strong>ea</strong>r &gt; ä &gt; ᚫ</li>
-                <li>As in D<strong>ea</strong>r &gt; ë &gt; ᛠ</li>
-                <li>As in R<strong>ea</strong>ct or
-                Br<strong>ea</strong>d &gt; ea &gt; ᛖᚪ</li>
-                </ul>
-                <h4 id="i">i</h4>
-                <ul>
-                <li>As in K<strong>i</strong>te &gt; ï &gt; ᛇ</li>
-                <li>As in K<strong>i</strong>t &gt; i &gt; ᛁ</li>
-                </ul>
-                <h4 id="o">o</h4>
-                <ul>
-                <li>As in h<strong>o</strong>t &gt; o &gt; ᚩ</li>
-                <li>As in w<strong>o</strong>rd &gt; ö &gt; ᛟ</li>
-                </ul>
-                <h4 id="ue">ue</h4>
-                <ul>
-                <li>As in c<strong>ue</strong> &gt; ü &gt; ᚣ</li>
-                <li>As in d<strong>ue</strong>t &gt; ue &gt; ᚢᛖ</li>
-                </ul>
-                <h4 id="th">th</h4>
-                <ul>
-                <li>As in <strong>th</strong>in (þ) &gt; þ &gt; ᚦ</li>
-                <li>As in <strong>th</strong>is (ð) &gt; þ &gt; ᚦ</li>
-                <li>As in ho<strong>th</strong>ead &gt; th &gt; ᛏᚻ</li>
-                </ul>
-                <h4 id="ng">ng</h4>
-                <ul>
-                <li>As in E<strong>ng</strong>lish &gt; ŋ &gt; ᛝ</li>
-                <li>As in o<strong>ng</strong>oing &gt; ng &gt; ᚾᚷ</li>
-                </ul>
+                <p>Personally, for my use, I previously tried to map the
+                digraph/monograph runes only when the English
+                pronunciation required it, but I have since revised my
+                opinion and just use it as a general replacement for
+                those letter combinations, as how a word is written in
+                English is only a hint and not a directive of its
+                pronunciation.</p>
                 <h3 id="writing-of-the-special-characters">Writing of
                 the special characters</h3>
                 <p>On linux and unix systems you can use the compose key
@@ -724,19 +694,10 @@
                 linux like compose functionality, for example this. Here
                 is a table of compose key descriptions.</p>
                 <table>
-                <colgroup>
-                <col style="width: 9%" />
-                <col style="width: 9%" />
-                <col style="width: 13%" />
-                <col style="width: 19%" />
-                <col style="width: 19%" />
-                <col style="width: 28%" />
-                </colgroup>
                 <thead>
                 <tr class="header">
                 <th>Upper</th>
                 <th>Lower</th>
-                <th>As in</th>
                 <th>Unicode Upper</th>
                 <th>Unicode Lower</th>
                 <th>Compose +</th>
@@ -746,7 +707,6 @@
                 <tr class="odd">
                 <td>Ä</td>
                 <td>ä</td>
-                <td>B<strong>ea</strong>r</td>
                 <td>00c4</td>
                 <td>00e4</td>
                 <td>“ then A or a</td>
@@ -754,7 +714,6 @@
                 <tr class="even">
                 <td>Ë</td>
                 <td>ë</td>
-                <td>H<strong>ea</strong>r</td>
                 <td>112</td>
                 <td>113</td>
                 <td>“ then E or e</td>
@@ -762,7 +721,6 @@
                 <tr class="odd">
                 <td>Ï</td>
                 <td>ï</td>
-                <td>H<strong>i</strong>de</td>
                 <td>00cf</td>
                 <td>00ef</td>
                 <td>“ then I or i</td>
@@ -770,7 +728,6 @@
                 <tr class="even">
                 <td>Ö</td>
                 <td>ö</td>
-                <td>W<strong>o</strong>rd</td>
                 <td>00d6</td>
                 <td>00f6</td>
                 <td>“ then O or o</td>
@@ -778,7 +735,6 @@
                 <tr class="odd">
                 <td>Ü</td>
                 <td>ü</td>
-                <td>C<strong>ue</strong>s</td>
                 <td>00dc</td>
                 <td>00fc</td>
                 <td>“ then U or u</td>
@@ -786,7 +742,6 @@
                 <tr class="even">
                 <td>Ŋ</td>
                 <td>ŋ</td>
-                <td>Pi<strong>ng</strong></td>
                 <td>014a</td>
                 <td>014b</td>
                 <td>N then G or n then g</td>
@@ -794,7 +749,6 @@
                 <tr class="odd">
                 <td>Þ</td>
                 <td>þ</td>
-                <td><strong>Th</strong>e</td>
                 <td>00de</td>
                 <td>00fe</td>
                 <td>T then H or t then h</td>
