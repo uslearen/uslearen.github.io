@@ -68,7 +68,7 @@ The premise is that for each common letter in the Latin Script I needed and Equi
 
 I have noticed that many runic scripts also avoid horizontal lines, my hypothesis is that carvings where done left to right, due to right hand being dominant and thus holding the scratching implement. Thus writing would have been along the horizontal axis. That means that when a part of a tree is split to provide a blank to write on, the grain of the wood would also be horizontal. If you would carve horizontal lines you increase the likelihood of unintentionally splitting the wood again.
 
-On the surface this makes no sense, as the surviving material we have is either thick wood, metal or stone, neither having any real danger of splitting. However I further hypothesis that the ‘daily’ writing was done on much thinner pieces of wood, think popsicle sticks and then the risk of splitting is very real. There is precedence in that hypothesis, for example, the [Bryggen Rune #B149](https://skaldic.org/db.php?id=15061&if=runic&table=mss).
+On the surface this makes no sense, as the surviving material we have is either thick wood, metal or stone, neither having any real danger of splitting. However I further hypothesis that the ‘daily’ writing was done on much thinner pieces of wood, think popsicle sticks and then the risk of splitting is very real. There is precedence in that hypothesis, for example, the [Bryggen Rune #B149](http://viking.archeurope.com/@images/Bryggen%20Runes/B149a.jpg).
 
 As such I have taken the above as a design philosophy.
 
@@ -101,7 +101,8 @@ According to [R.I. Page 'An Introduction to English Runes'](https://www.google.c
 
 > Apparently they also invented new runes, either filling gaps they felt existed, or providing runic equivalents for Roman letters not represented in the epigraphical futhorc: ᛡ ‘io’, ᛢ ‘q’, ᛥ ‘st’. These were never, I think, intended for practical use, and are therefore only curiosities in the history of runic studies, showing that the eccentricities of some present-day runologists were anticipated when runes were still a living, or perhaps a dying, script.
 
-Even though the consensus is that ᛢ is made up, it is the closest I can get to an 'attested' form so for practical purposes for me that is sufficient.
+Even though the consensus is that ᛢ is made up, it should be put into context
+that is was made up around the 11th century, with reference found in [Cotton MS Domitian A IX, f 11](https://searcharchives.bl.uk/catalog/041-001103666), for practical purposes it is the closest I can get to an 'attested' form so for me that is sufficient.
 
 **V**
 
