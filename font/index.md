@@ -6,7 +6,7 @@ og-description: A free font for writing Modern English in the extended Futhorc r
 og-image: https://uslearen.com/images/anglish_runes.png
 og-url: https://uslearen.com/font/
 ---
-TL;DR [Download](#download)
+### TL;DR [Download the font](#download)
 
 As part of creating a book I had a requirement for an easy to use runic font. Since I didn’t find anything suitable for my needs I created one. The font is in a usable state, so I decided to make it available to the general public.
 
