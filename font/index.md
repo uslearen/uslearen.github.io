@@ -19,7 +19,7 @@ The font is build upon [Noto Sans Regular](https://https://github.com/notofonts/
 
 This is an image of the runes being rendered in the font.
 
-![](../images/table_full_runic.png)
+![](../images/transliteration_table.png)
 
 If your browser [supports](https://www.w3schools.com/cssref/atrule_font-face.php) custom fonts (it likely will) you will see them in this table.
 
