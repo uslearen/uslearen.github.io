@@ -1,8 +1,15 @@
 ---
 title: Anglish Runic Font
+social-card: true
+og-title: Anglish Runic Font
+og-description: A free font for writing Modern English in the extended Futhorc runes.
+og-image: https://uslearen.com/images/anglish_runes.png
+og-url: https://uslearen.com/font/
 ---
+TL;DR [Download](#download)
 
 As part of creating a book I had a requirement for an easy to use runic font. Since I didn’t find anything suitable for my needs I created one. The font is in a usable state, so I decided to make it available to the general public.
+
 
 # Anglish Runic Font
 
@@ -19,7 +26,7 @@ The font is build upon [Noto Sans Regular](https://https://github.com/notofonts/
 
 This is an image of the runes being rendered in the font.
 
-![](../images/transliteration_table.png)
+![](../images/anglish_runes.png)
 
 If your browser [supports](https://www.w3schools.com/cssref/atrule_font-face.php) custom fonts (it likely will) you will see them in this table.
 
